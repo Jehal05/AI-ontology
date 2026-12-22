@@ -1,0 +1,12 @@
+# For developers only. Not shipped in the installer.
+-r requirements.txt
+pytest==9.2.0
+httpx2==2.18.1
+pillow==13.0.0
+
+httpcore2==2.18.1
+iniconfig==2.3.1
+packaging==26.4
+pluggy==1.7.0
+pygments==2.21.0
+truststore==0.10.5

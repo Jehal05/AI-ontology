@@ -1,0 +1,1025 @@
+{
+ "pump-unit5-2023": {
+  "file": "pump-unit5-2023.pdf",
+  "sha256": "4312ba8521123a8e0f43d91208a3d8cc74988e2a683651887146aa240b6d6ee6",
+  "size_bytes": 116654,
+  "pages": [
+   {
+    "text": "Pump Inspection Report\nUnit 5\nReport date: 14 March 2023\n\nEquipment E-101 was inspected during the planned shutdown.\nThe casing, seal and bearing housing were opened and cleaned.\nPump E101 was returned to service on 16 March 2023.",
+    "confidence": 0.97,
+    "image_file": "pump-unit5-2023-p1.png",
+    "width": 1240,
+    "height": 1754,
+    "words": [
+     {
+      "text": "Pump",
+      "confidence": 0.95,
+      "x": 0.08629,
+      "y": 0.07754,
+      "width": 0.10806,
+      "height": 0.02452
+     },
+     {
+      "text": "Inspection",
+      "confidence": 0.97,
+      "x": 0.20084,
+      "y": 0.07697,
+      "width": 0.19435,
+      "height": 0.02509
+     },
+     {
+      "text": "Report",
+      "confidence": 0.97,
+      "x": 0.40198,
+      "y": 0.07754,
+      "width": 0.12823,
+      "height": 0.02452
+     },
+     {
+      "text": "Unit",
+      "confidence": 0.98,
+      "x": 0.08629,
+      "y": 0.12087,
+      "width": 0.05081,
+      "height": 0.01539
+     },
+     {
+      "text": "5",
+      "confidence": 0.95,
+      "x": 0.13945,
+      "y": 0.12144,
+      "width": 0.01935,
+      "height": 0.01482
+     },
+     {
+      "text": "Report",
+      "confidence": 0.96,
+      "x": 0.08629,
+      "y": 0.15336,
+      "width": 0.07984,
+      "height": 0.01824
+     },
+     {
+      "text": "date:",
+      "confidence": 0.97,
+      "x": 0.16835,
+      "y": 0.15279,
+      "width": 0.06371,
+      "height": 0.01539
+     },
+     {
+      "text": "14",
+      "confidence": 0.97,
+      "x": 0.23407,
+      "y": 0.15336,
+      "width": 0.03387,
+      "height": 0.01482
+     },
+     {
+      "text": "March",
+      "confidence": 0.98,
+      "x": 0.26998,
+      "y": 0.15279,
+      "width": 0.07339,
+      "height": 0.01539
+     },
+     {
+      "text": "2023",
+      "confidence": 0.97,
+      "x": 0.34601,
+      "y": 0.15336,
+      "width": 0.0621,
+      "height": 0.01482
+     },
+     {
+      "text": "Equipment",
+      "confidence": 0.98,
+      "x": 0.08629,
+      "y": 0.21665,
+      "width": 0.12742,
+      "height": 0.01881
+     },
+     {
+      "text": "E-101",
+      "confidence": 0.98,
+      "x": 0.21608,
+      "y": 0.21722,
+      "width": 0.07016,
+      "height": 0.01482
+     },
+     {
+      "text": "was",
+      "confidence": 0.98,
+      "x": 0.28877,
+      "y": 0.22007,
+      "width": 0.04919,
+      "height": 0.01197
+     },
+     {
+      "text": "inspected",
+      "confidence": 0.97,
+      "x": 0.34003,
+      "y": 0.21665,
+      "width": 0.11532,
+      "height": 0.01881
+     },
+     {
+      "text": "during",
+      "confidence": 0.96,
+      "x": 0.45732,
+      "y": 0.21665,
+      "width": 0.07742,
+      "height": 0.01881
+     },
+     {
+      "text": "the",
+      "confidence": 0.97,
+      "x": 0.53737,
+      "y": 0.21665,
+      "width": 0.04194,
+      "height": 0.01539
+     },
+     {
+      "text": "planned",
+      "confidence": 0.95,
+      "x": 0.58163,
+      "y": 0.21665,
+      "width": 0.09597,
+      "height": 0.01881
+     },
+     {
+      "text": "shutdown.",
+      "confidence": 0.98,
+      "x": 0.68013,
+      "y": 0.21665,
+      "width": 0.12258,
+      "height": 0.01539
+     },
+     {
+      "text": "The",
+      "confidence": 0.97,
+      "x": 0.08548,
+      "y": 0.24857,
+      "width": 0.04758,
+      "height": 0.01539
+     },
+     {
+      "text": "casing,",
+      "confidence": 0.98,
+      "x": 0.13548,
+      "y": 0.24857,
+      "width": 0.08468,
+      "height": 0.01881
+     },
+     {
+      "text": "seal",
+      "confidence": 0.98,
+      "x": 0.22279,
+      "y": 0.24857,
+      "width": 0.05081,
+      "height": 0.01539
+     },
+     {
+      "text": "and",
+      "confidence": 0.98,
+      "x": 0.27576,
+      "y": 0.24857,
+      "width": 0.04758,
+      "height": 0.01539
+     },
+     {
+      "text": "bearing",
+      "confidence": 0.96,
+      "x": 0.32543,
+      "y": 0.24857,
+      "width": 0.09113,
+      "height": 0.01881
+     },
+     {
+      "text": "housing",
+      "confidence": 0.96,
+      "x": 0.4189,
+      "y": 0.24857,
+      "width": 0.09435,
+      "height": 0.01881
+     },
+     {
+      "text": "were",
+      "confidence": 0.99,
+      "x": 0.51522,
+      "y": 0.252,
+      "width": 0.05968,
+      "height": 0.01197
+     },
+     {
+      "text": "opened",
+      "confidence": 0.99,
+      "x": 0.57747,
+      "y": 0.24857,
+      "width": 0.08952,
+      "height": 0.01881
+     },
+     {
+      "text": "and",
+      "confidence": 0.98,
+      "x": 0.66925,
+      "y": 0.24857,
+      "width": 0.04758,
+      "height": 0.01539
+     },
+     {
+      "text": "cleaned.",
+      "confidence": 0.99,
+      "x": 0.71893,
+      "y": 0.24857,
+      "width": 0.10081,
+      "height": 0.01539
+     },
+     {
+      "text": "Pump",
+      "confidence": 0.97,
+      "x": 0.08629,
+      "y": 0.28107,
+      "width": 0.06855,
+      "height": 0.01824
+     },
+     {
+      "text": "E101",
+      "confidence": 0.95,
+      "x": 0.15736,
+      "y": 0.28107,
+      "width": 0.0621,
+      "height": 0.01482
+     },
+     {
+      "text": "was",
+      "confidence": 0.96,
+      "x": 0.2219,
+      "y": 0.28392,
+      "width": 0.04919,
+      "height": 0.01197
+     },
+     {
+      "text": "returned",
+      "confidence": 0.97,
+      "x": 0.27316,
+      "y": 0.2805,
+      "width": 0.10242,
+      "height": 0.01539
+     },
+     {
+      "text": "to",
+      "confidence": 0.96,
+      "x": 0.37766,
+      "y": 0.28164,
+      "width": 0.02742,
+      "height": 0.01425
+     },
+     {
+      "text": "service",
+      "confidence": 0.97,
+      "x": 0.40751,
+      "y": 0.2805,
+      "width": 0.08548,
+      "height": 0.01539
+     },
+     {
+      "text": "on",
+      "confidence": 0.99,
+      "x": 0.4956,
+      "y": 0.28392,
+      "width": 0.03306,
+      "height": 0.01197
+     },
+     {
+      "text": "16",
+      "confidence": 0.98,
+      "x": 0.53091,
+      "y": 0.28107,
+      "width": 0.03387,
+      "height": 0.01482
+     },
+     {
+      "text": "March",
+      "confidence": 0.97,
+      "x": 0.56682,
+      "y": 0.2805,
+      "width": 0.07339,
+      "height": 0.01539
+     },
+     {
+      "text": "2023.",
+      "confidence": 0.95,
+      "x": 0.64284,
+      "y": 0.28107,
+      "width": 0.06935,
+      "height": 0.01482
+     }
+    ]
+   },
+   {
+    "text": "Finding\nOutboard bearing of E-101 shows wear on the inner race.\nVibration was measured at 7.1 mm/s before the shutdown.\n\nRecommended action\nReplace the outboard bearing of E-101 at the next shutdown.",
+    "confidence": 0.97,
+    "image_file": "pump-unit5-2023-p2.png",
+    "width": 1240,
+    "height": 1754,
+    "words": [
+     {
+      "text": "Finding",
+      "confidence": 0.98,
+      "x": 0.08629,
+      "y": 0.07697,
+      "width": 0.14113,
+      "height": 0.02566
+     },
+     {
+      "text": "Outboard",
+      "confidence": 0.96,
+      "x": 0.08629,
+      "y": 0.12087,
+      "width": 0.11129,
+      "height": 0.01539
+     },
+     {
+      "text": "bearing",
+      "confidence": 0.97,
+      "x": 0.19965,
+      "y": 0.12087,
+      "width": 0.09113,
+      "height": 0.01881
+     },
+     {
+      "text": "of",
+      "confidence": 0.97,
+      "x": 0.29312,
+      "y": 0.12087,
+      "width": 0.02742,
+      "height": 0.01539
+     },
+     {
+      "text": "E-101",
+      "confidence": 0.97,
+      "x": 0.32206,
+      "y": 0.12144,
+      "width": 0.07016,
+      "height": 0.01482
+     },
+     {
+      "text": "shows",
+      "confidence": 0.97,
+      "x": 0.39476,
+      "y": 0.12087,
+      "width": 0.075,
+      "height": 0.01539
+     },
+     {
+      "text": "wear",
+      "confidence": 0.95,
+      "x": 0.47208,
+      "y": 0.12429,
+      "width": 0.06048,
+      "height": 0.01197
+     },
+     {
+      "text": "on",
+      "confidence": 0.97,
+      "x": 0.53475,
+      "y": 0.12429,
+      "width": 0.03306,
+      "height": 0.01197
+     },
+     {
+      "text": "the",
+      "confidence": 0.98,
+      "x": 0.57006,
+      "y": 0.12087,
+      "width": 0.04194,
+      "height": 0.01539
+     },
+     {
+      "text": "inner",
+      "confidence": 0.97,
+      "x": 0.61431,
+      "y": 0.12087,
+      "width": 0.06371,
+      "height": 0.01539
+     },
+     {
+      "text": "race.",
+      "confidence": 0.97,
+      "x": 0.67959,
+      "y": 0.12429,
+      "width": 0.06129,
+      "height": 0.01197
+     },
+     {
+      "text": "Vibration",
+      "confidence": 0.99,
+      "x": 0.08629,
+      "y": 0.15279,
+      "width": 0.10645,
+      "height": 0.01539
+     },
+     {
+      "text": "was",
+      "confidence": 0.96,
+      "x": 0.19543,
+      "y": 0.15621,
+      "width": 0.04919,
+      "height": 0.01197
+     },
+     {
+      "text": "measured",
+      "confidence": 0.97,
+      "x": 0.24669,
+      "y": 0.15279,
+      "width": 0.11774,
+      "height": 0.01539
+     },
+     {
+      "text": "at",
+      "confidence": 0.99,
+      "x": 0.36672,
+      "y": 0.15393,
+      "width": 0.02742,
+      "height": 0.01425
+     },
+     {
+      "text": "7.1",
+      "confidence": 0.97,
+      "x": 0.3966,
+      "y": 0.15336,
+      "width": 0.04113,
+      "height": 0.01482
+     },
+     {
+      "text": "mm/s",
+      "confidence": 0.97,
+      "x": 0.43969,
+      "y": 0.15336,
+      "width": 0.06855,
+      "height": 0.01653
+     },
+     {
+      "text": "before",
+      "confidence": 0.95,
+      "x": 0.51026,
+      "y": 0.15279,
+      "width": 0.07742,
+      "height": 0.01539
+     },
+     {
+      "text": "the",
+      "confidence": 0.96,
+      "x": 0.59013,
+      "y": 0.15279,
+      "width": 0.04194,
+      "height": 0.01539
+     },
+     {
+      "text": "shutdown.",
+      "confidence": 0.96,
+      "x": 0.63439,
+      "y": 0.15279,
+      "width": 0.12258,
+      "height": 0.01539
+     },
+     {
+      "text": "Recommended",
+      "confidence": 0.95,
+      "x": 0.08629,
+      "y": 0.21836,
+      "width": 0.27339,
+      "height": 0.02052
+     },
+     {
+      "text": "action",
+      "confidence": 0.98,
+      "x": 0.36568,
+      "y": 0.21836,
+      "width": 0.11774,
+      "height": 0.02052
+     },
+     {
+      "text": "Replace",
+      "confidence": 0.99,
+      "x": 0.08629,
+      "y": 0.26226,
+      "width": 0.09435,
+      "height": 0.01881
+     },
+     {
+      "text": "the",
+      "confidence": 0.95,
+      "x": 0.18281,
+      "y": 0.26226,
+      "width": 0.04194,
+      "height": 0.01539
+     },
+     {
+      "text": "outboard",
+      "confidence": 0.97,
+      "x": 0.22707,
+      "y": 0.26226,
+      "width": 0.10726,
+      "height": 0.01539
+     },
+     {
+      "text": "bearing",
+      "confidence": 0.97,
+      "x": 0.33645,
+      "y": 0.26226,
+      "width": 0.09113,
+      "height": 0.01881
+     },
+     {
+      "text": "of",
+      "confidence": 0.97,
+      "x": 0.42993,
+      "y": 0.26226,
+      "width": 0.02742,
+      "height": 0.01539
+     },
+     {
+      "text": "E-101",
+      "confidence": 0.96,
+      "x": 0.45887,
+      "y": 0.26283,
+      "width": 0.07016,
+      "height": 0.01482
+     },
+     {
+      "text": "at",
+      "confidence": 0.99,
+      "x": 0.53157,
+      "y": 0.2634,
+      "width": 0.02742,
+      "height": 0.01425
+     },
+     {
+      "text": "the",
+      "confidence": 0.98,
+      "x": 0.56144,
+      "y": 0.26226,
+      "width": 0.04194,
+      "height": 0.01539
+     },
+     {
+      "text": "next",
+      "confidence": 0.97,
+      "x": 0.6057,
+      "y": 0.2634,
+      "width": 0.05484,
+      "height": 0.01425
+     },
+     {
+      "text": "shutdown.",
+      "confidence": 0.97,
+      "x": 0.66293,
+      "y": 0.26226,
+      "width": 0.12258,
+      "height": 0.01539
+     }
+    ]
+   }
+  ]
+ },
+ "exchanger-unit7-2024": {
+  "file": "exchanger-unit7-2024.pdf",
+  "sha256": "8d8fce766fc0c8418a6517ad9ddf437d9bc6fa1b77367c5f185877e0f05b0a29",
+  "size_bytes": 54515,
+  "pages": [
+   {
+    "text": "Heat Exchanger Inspection Report\nUnit 7\nReport date: 2 September 2024\n\nExchanger E-101 was hydrotested and no leaks were seen.\nTube bundle thickness was within the allowed limits.",
+    "confidence": 0.95,
+    "image_file": "exchanger-unit7-2024-p1.png",
+    "width": 1240,
+    "height": 1754,
+    "words": [
+     {
+      "text": "Heat",
+      "confidence": 0.97,
+      "x": 0.08629,
+      "y": 0.07754,
+      "width": 0.09113,
+      "height": 0.01995
+     },
+     {
+      "text": "Exchanger",
+      "confidence": 0.97,
+      "x": 0.18359,
+      "y": 0.07697,
+      "width": 0.19597,
+      "height": 0.02566
+     },
+     {
+      "text": "Inspection",
+      "confidence": 0.95,
+      "x": 0.3854,
+      "y": 0.07697,
+      "width": 0.19435,
+      "height": 0.02509
+     },
+     {
+      "text": "Report",
+      "confidence": 0.95,
+      "x": 0.58653,
+      "y": 0.07754,
+      "width": 0.12823,
+      "height": 0.02452
+     },
+     {
+      "text": "Unit",
+      "confidence": 0.96,
+      "x": 0.08629,
+      "y": 0.12087,
+      "width": 0.05081,
+      "height": 0.01539
+     },
+     {
+      "text": "7",
+      "confidence": 0.94,
+      "x": 0.13945,
+      "y": 0.12144,
+      "width": 0.01935,
+      "height": 0.01482
+     },
+     {
+      "text": "Report",
+      "confidence": 0.96,
+      "x": 0.08629,
+      "y": 0.15336,
+      "width": 0.07984,
+      "height": 0.01824
+     },
+     {
+      "text": "date:",
+      "confidence": 0.95,
+      "x": 0.16835,
+      "y": 0.15279,
+      "width": 0.06371,
+      "height": 0.01539
+     },
+     {
+      "text": "2",
+      "confidence": 0.95,
+      "x": 0.23407,
+      "y": 0.15336,
+      "width": 0.01935,
+      "height": 0.01482
+     },
+     {
+      "text": "September",
+      "confidence": 0.97,
+      "x": 0.25562,
+      "y": 0.15279,
+      "width": 0.12984,
+      "height": 0.01881
+     },
+     {
+      "text": "2024",
+      "confidence": 0.95,
+      "x": 0.38766,
+      "y": 0.15336,
+      "width": 0.0621,
+      "height": 0.01482
+     },
+     {
+      "text": "Exchanger",
+      "confidence": 0.94,
+      "x": 0.08629,
+      "y": 0.21665,
+      "width": 0.125,
+      "height": 0.01881
+     },
+     {
+      "text": "E-101",
+      "confidence": 0.94,
+      "x": 0.21312,
+      "y": 0.21722,
+      "width": 0.07016,
+      "height": 0.01482
+     },
+     {
+      "text": "was",
+      "confidence": 0.93,
+      "x": 0.28581,
+      "y": 0.22007,
+      "width": 0.04919,
+      "height": 0.01197
+     },
+     {
+      "text": "hydrotested",
+      "confidence": 0.96,
+      "x": 0.33707,
+      "y": 0.21665,
+      "width": 0.14113,
+      "height": 0.01881
+     },
+     {
+      "text": "and",
+      "confidence": 0.95,
+      "x": 0.48051,
+      "y": 0.21665,
+      "width": 0.04758,
+      "height": 0.01539
+     },
+     {
+      "text": "no",
+      "confidence": 0.95,
+      "x": 0.53018,
+      "y": 0.22007,
+      "width": 0.03306,
+      "height": 0.01197
+     },
+     {
+      "text": "leaks",
+      "confidence": 0.95,
+      "x": 0.56549,
+      "y": 0.21665,
+      "width": 0.06371,
+      "height": 0.01539
+     },
+     {
+      "text": "were",
+      "confidence": 0.95,
+      "x": 0.63153,
+      "y": 0.22007,
+      "width": 0.05968,
+      "height": 0.01197
+     },
+     {
+      "text": "seen.",
+      "confidence": 0.97,
+      "x": 0.69378,
+      "y": 0.22007,
+      "width": 0.06613,
+      "height": 0.01197
+     },
+     {
+      "text": "Tube",
+      "confidence": 0.94,
+      "x": 0.08548,
+      "y": 0.24857,
+      "width": 0.05887,
+      "height": 0.01539
+     },
+     {
+      "text": "bundle",
+      "confidence": 0.95,
+      "x": 0.1464,
+      "y": 0.24857,
+      "width": 0.08226,
+      "height": 0.01539
+     },
+     {
+      "text": "thickness",
+      "confidence": 0.95,
+      "x": 0.23106,
+      "y": 0.24857,
+      "width": 0.11129,
+      "height": 0.01539
+     },
+     {
+      "text": "was",
+      "confidence": 0.96,
+      "x": 0.34493,
+      "y": 0.252,
+      "width": 0.04919,
+      "height": 0.01197
+     },
+     {
+      "text": "within",
+      "confidence": 0.96,
+      "x": 0.39619,
+      "y": 0.24857,
+      "width": 0.07339,
+      "height": 0.01539
+     },
+     {
+      "text": "the",
+      "confidence": 0.95,
+      "x": 0.47189,
+      "y": 0.24857,
+      "width": 0.04194,
+      "height": 0.01539
+     },
+     {
+      "text": "allowed",
+      "confidence": 0.97,
+      "x": 0.51614,
+      "y": 0.24857,
+      "width": 0.09194,
+      "height": 0.01539
+     },
+     {
+      "text": "limits.",
+      "confidence": 0.96,
+      "x": 0.61023,
+      "y": 0.24857,
+      "width": 0.07339,
+      "height": 0.01539
+     }
+    ]
+   }
+  ]
+ },
+ "maintenance-note-unit5": {
+  "file": "maintenance-note-unit5.pdf",
+  "sha256": "c60129a18603176667b53e18fe3ce037d1ececf2db4ac27d0540542a1d29318e",
+  "size_bytes": 806853,
+  "pages": [
+   {
+    "text": "Maintenance Note\nUnit 5\n\nChecked E 101 after a noise complaint from the night shift.\nCoupling guard refitted. No further work needed.",
+    "confidence": 0.62,
+    "image_file": "maintenance-note-unit5-p1.png",
+    "width": 1240,
+    "height": 1754,
+    "words": [
+     {
+      "text": "Maintenance",
+      "confidence": 0.58,
+      "x": 0.08629,
+      "y": 0.07697,
+      "width": 0.23871,
+      "height": 0.02052
+     },
+     {
+      "text": "Note",
+      "confidence": 0.72,
+      "x": 0.33145,
+      "y": 0.07754,
+      "width": 0.09113,
+      "height": 0.01995
+     },
+     {
+      "text": "Unit",
+      "confidence": 0.52,
+      "x": 0.08629,
+      "y": 0.12087,
+      "width": 0.05081,
+      "height": 0.01539
+     },
+     {
+      "text": "5",
+      "confidence": 0.67,
+      "x": 0.13945,
+      "y": 0.12144,
+      "width": 0.01935,
+      "height": 0.01482
+     },
+     {
+      "text": "Checked",
+      "confidence": 0.69,
+      "x": 0.08629,
+      "y": 0.18472,
+      "width": 0.10161,
+      "height": 0.01539
+     },
+     {
+      "text": "E",
+      "confidence": 0.62,
+      "x": 0.19037,
+      "y": 0.18529,
+      "width": 0.01935,
+      "height": 0.01482
+     },
+     {
+      "text": "101",
+      "confidence": 0.61,
+      "x": 0.21182,
+      "y": 0.18529,
+      "width": 0.04758,
+      "height": 0.01482
+     },
+     {
+      "text": "after",
+      "confidence": 0.73,
+      "x": 0.2621,
+      "y": 0.18472,
+      "width": 0.05887,
+      "height": 0.01539
+     },
+     {
+      "text": "a",
+      "confidence": 0.73,
+      "x": 0.32272,
+      "y": 0.18814,
+      "width": 0.01855,
+      "height": 0.01197
+     },
+     {
+      "text": "noise",
+      "confidence": 0.7,
+      "x": 0.34374,
+      "y": 0.18472,
+      "width": 0.06452,
+      "height": 0.01539
+     },
+     {
+      "text": "complaint",
+      "confidence": 0.61,
+      "x": 0.41099,
+      "y": 0.18472,
+      "width": 0.11694,
+      "height": 0.01881
+     },
+     {
+      "text": "from",
+      "confidence": 0.52,
+      "x": 0.53029,
+      "y": 0.18472,
+      "width": 0.05726,
+      "height": 0.01539
+     },
+     {
+      "text": "the",
+      "confidence": 0.56,
+      "x": 0.59003,
+      "y": 0.18472,
+      "width": 0.04194,
+      "height": 0.01539
+     },
+     {
+      "text": "night",
+      "confidence": 0.62,
+      "x": 0.63429,
+      "y": 0.18472,
+      "width": 0.0629,
+      "height": 0.01881
+     },
+     {
+      "text": "shift.",
+      "confidence": 0.52,
+      "x": 0.69957,
+      "y": 0.18472,
+      "width": 0.06048,
+      "height": 0.01539
+     },
+     {
+      "text": "Coupling",
+      "confidence": 0.68,
+      "x": 0.08629,
+      "y": 0.21665,
+      "width": 0.10403,
+      "height": 0.01881
+     },
+     {
+      "text": "guard",
+      "confidence": 0.6,
+      "x": 0.19291,
+      "y": 0.21665,
+      "width": 0.07097,
+      "height": 0.01881
+     },
+     {
+      "text": "refitted.",
+      "confidence": 0.61,
+      "x": 0.26581,
+      "y": 0.21665,
+      "width": 0.09516,
+      "height": 0.01539
+     },
+     {
+      "text": "No",
+      "confidence": 0.5,
+      "x": 0.36305,
+      "y": 0.21722,
+      "width": 0.03548,
+      "height": 0.01482
+     },
+     {
+      "text": "further",
+      "confidence": 0.5,
+      "x": 0.40095,
+      "y": 0.21665,
+      "width": 0.08306,
+      "height": 0.01539
+     },
+     {
+      "text": "work",
+      "confidence": 0.64,
+      "x": 0.48604,
+      "y": 0.21665,
+      "width": 0.06048,
+      "height": 0.01539
+     },
+     {
+      "text": "needed.",
+      "confidence": 0.72,
+      "x": 0.54787,
+      "y": 0.21665,
+      "width": 0.09677,
+      "height": 0.01539
+     }
+    ]
+   }
+  ]
+ },
+ "corrupt": {
+  "file": "corrupt.pdf",
+  "sha256": "806266e9f579dd8ea40b54276777f8096add631802f259f04e9415a7b8671bd0",
+  "size_bytes": 62,
+  "pages": []
+ }
+}

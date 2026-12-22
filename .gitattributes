@@ -1,0 +1,6 @@
+* text=auto
+*.bat text eol=crlf
+# Changing line endings in these would change their hashes.
+*.pdf binary
+*.png binary
+app/swagger_ui/** -text
